@@ -2,6 +2,21 @@
 
 Newest version first.
 
+## 1.0.4
+
+- Add accounts by signing in on Roblox's own page. No cookie needed
+- Cancel one account while the others keep launching
+- See about how long a launch still takes
+- A private server link that doesn't work any more is reported before any game opens
+- Bring all games to the front with Ctrl+Alt+B
+- The account page shows what the app did after a disconnect or crash
+- Choose the corner and monitor for pop-ups, or keep them until you close them
+- Make your own color theme, and share your colors as text
+- See every website the app connects to, in Help
+- The first start of the download is about twice as fast
+- Uses much less memory while its window is minimized
+- New users start with fewer extras switched on
+
 ## 1.0.3
 
 - An account that didn't launch shows why, under its name

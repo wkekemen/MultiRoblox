@@ -10,21 +10,33 @@ A free Windows app for running several Roblox accounts at the same time.
 - Your own colors, background picture, side bar and hotkeys
 - English, Spanish and Brazilian Portuguese
 
+![The accounts screen, with made-up accounts](pictures/accounts.png)
+
 ## Download
 
 1. Open [the latest release](../../releases/latest) and download `MultiRoblox.zip`.
 2. Unzip it and open `MultiRoblox.exe` in the `MultiRoblox` folder.
-3. Press **Add accounts** and add your own accounts.
+3. Press **Add accounts**, then **Sign in with Roblox**, and sign in to your own account. Do this once for each account.
 
 You need 64-bit Windows 10 or 11. Windows may warn that the publisher is unknown, because the app isn't signed.
 
-New versions are offered inside the app. Press **Install** and it updates itself. Have an idea? [Send it here](../../issues/new?template=idea.yml). See [what changed in each version](CHANGES.md).
+New versions are offered inside the app. Press **Install** and it updates itself. Have an idea? [Send it here](../../issues/new?template=idea.yml). See [what changed in each version](CHANGES.md) and the [known problems](KNOWN-PROBLEMS.md).
 
 ## Your accounts stay on your PC
 
-The app comes without any accounts. It adds yours with their `.ROBLOSECURITY` cookie, which works like a password: **never send it to anyone**. Cookies are encrypted for your Windows user, saved in `%APPDATA%\MultiRoblox`, and only sent to Roblox. Backups never contain them.
+The app comes without any accounts. You sign in on Roblox's own page, and the app never saves your password. It keeps the login cookie that Roblox gives back. That cookie works like a password: **never send it to anyone**. Cookies are encrypted for your Windows user, saved in `%APPDATA%\MultiRoblox`, and only sent to Roblox. Backups never contain them.
 
-The app also asks GitHub for new versions and ipinfo.io where a game server is. You can turn both off in Settings. Discord alerts are only sent if you add your own webhook.
+The app also asks GitHub for new versions and ipinfo.io where a game server is. You can turn both off in Settings. Discord alerts are only sent if you add your own webhook. Help, **Connections** in the app lists every website it uses and why.
+
+## Pictures
+
+The accounts and games in these pictures are made up.
+
+![Live pictures of every open game](pictures/live-view.png)
+
+![Open games with their memory and CPU use](pictures/open-games.png)
+
+![Play history per account](pictures/history.png)
 
 ## Before you use it
 
@@ -42,7 +54,7 @@ Because it isn't signed with a paid certificate, so Windows doesn't know who mad
 They stay on this PC. Cookies are encrypted for your Windows user and only sent to Roblox. Never send anyone a cookie: it works like a password.
 
 **An account says Login expired. What now?**
-Roblox ended that login, for example after a password change. Press Replace cookie next to the account and paste a new one. Its settings stay.
+Roblox ended that login, for example after a password change. Press Sign in again next to the account. Its settings stay.
 
 **Only one game opens. Why?**
 Close every Roblox window, then launch from this app. If it keeps happening, open More, Check for problems.
