@@ -1,0 +1,44 @@
+name: Idea
+description: Suggest something new, or a change to something the app already does
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read this. Never post a cookie or a password.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the app do?
+      placeholder: One idea for each form, please.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with?
+      placeholder: What are you trying to do, and what is annoying about it now?
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part of the app?
+      options:
+        - Accounts and launching
+        - Open games and windows
+        - Anti-AFK and rejoin
+        - Speed and graphics
+        - History and alerts
+        - Looks and settings
+        - Something else
+    validations:
+      required: true
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked through the other ideas, and this one isn't there yet.
+          required: true
