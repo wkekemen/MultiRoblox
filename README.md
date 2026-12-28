@@ -18,7 +18,7 @@ A free Windows app for running several Roblox accounts at the same time.
 
 You need 64-bit Windows 10 or 11. Windows may warn that the publisher is unknown, because the app isn't signed.
 
-New versions are offered inside the app. Press **Install** and it updates itself.
+New versions are offered inside the app. Press **Install** and it updates itself. Have an idea? [Send it here](../../issues/new?template=idea.yml). See [what changed in each version](CHANGES.md).
 
 ## Your accounts stay on your PC
 
@@ -29,6 +29,37 @@ The app also asks GitHub for new versions and ipinfo.io where a game server is. 
 ## Before you use it
 
 This is not made or approved by Roblox. Running several games, anti-AFK and changing Roblox's one-game limit can go against the rules of Roblox or of a game. Use it at your own risk.
+
+## Common questions
+
+**Can I get banned for using this?**
+It is possible. Roblox didn't make or approve this app, and running several games or anti-AFK can go against the rules of Roblox or of a game. Use it at your own risk, and try it with accounts you can afford to lose.
+
+**Why does Windows warn me about this app?**
+Because it isn't signed with a paid certificate, so Windows doesn't know who made it. Only download it from its GitHub page.
+
+**Are my accounts safe?**
+They stay on this PC. Cookies are encrypted for your Windows user and only sent to Roblox. Never send anyone a cookie: it works like a password.
+
+**An account says Login expired. What now?**
+Roblox ended that login, for example after a password change. Press Replace cookie next to the account and paste a new one. Its settings stay.
+
+**Only one game opens. Why?**
+Close every Roblox window, then launch from this app. If it keeps happening, open More, Check for problems.
+
+**Games still disconnect after 20 minutes. Why?**
+Check that Anti-AFK is on at the top. It has to bring each game to the front for a moment, which doesn't work while the PC is locked or asleep.
+
+**A hotkey does nothing. Why?**
+Another program may use the same keys. Settings, App and hotkeys marks those in orange. Click the keys there to choose others.
+
+**My PC gets slow. What helps?**
+Turn on CPU saver at the top, or use Suggest settings for my PC in Settings, FPS and graphics. More, What is slowing my PC shows how many games fit.
+
+**An update broke something. What now?**
+Settings, App and hotkeys has a button to go back one version. Your settings are backed up before each update.
+
+Found a problem? [Report it here](../../issues). Leave out account names, and never post a cookie.
 
 ## License
 
