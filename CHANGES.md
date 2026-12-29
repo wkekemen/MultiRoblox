@@ -2,6 +2,14 @@
 
 Newest version first.
 
+## 1.0.5
+
+- Live view works again in the download. The picture wall and the game switcher had the same problem
+- An error that keeps coming back is shown once, not over and over
+- A game you close before it has loaded no longer counts as a crash
+- The app closes normally when another program is using its settings file
+- A game link with an impossible number gets a clear message
+
 ## 1.0.4
 
 - Add accounts by signing in on Roblox's own page. No cookie needed
